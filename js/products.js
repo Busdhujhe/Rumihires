@@ -211,7 +211,7 @@ window.RUMI_PRODUCTS = [
     alsoCats: ["cameras"],
     item: "Instax Camera Bundle (all 3 cameras)",
     title: "instax camera bundle",
-    spec: "all 3 cameras · save $20 · 30 shots of film each",
+    spec: "all 3 cameras · save $20 · 90 shots of film in total",
     price: 200,
     bulk: "More or fewer shots of film available on enquiry",
     badge: "best value",
